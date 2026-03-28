@@ -1,0 +1,290 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 100px;
+
+  .logo {
+    height: 55px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 50px;
+
+    a {
+      text-decoration: none;
+      color: #000;
+      font-size: 18px;
+      font-weight: 500;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+}
+
+/* Lien actif */
+.nav-links a.active {
+  text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 223px;
+  margin: 0 100px;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-size: cover;
+  background-position: center;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);/**/
+    z-index: 1; /* overlay */
+  }
+
+  h2 {
+    position: relative;
+    z-index: 2; /**/  /* AU-DESSUS */
+    color: white;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+  }
+}
+
+/* CARDS CONTAINER */
+.cards {
+  margin: 50px 100px;
+  padding: 50px;
+  background: #f6f6f6;
+  border-radius: 25px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1; /* carré parfait */
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+
+  background-size: cover;
+  background-position: center;
+
+  /* dégradé rose comme Kasa */
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(#ff6060, #c94c4c);
+  }
+
+  p {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    z-index: 2;
+  }
+}
+/* FOOTER */
+.footer {
+  margin-top: 50px;
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+
+  .footer-logo {
+    height: 40px;
+    margin-bottom: 30px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 20px;
+
+    .logo {
+      height: 45px;
+    }
+
+    .nav-links {
+      gap: 20px;
+
+      a {
+        font-size: 14px;
+      }
+    }
+  }
+
+  /* HERO */
+  .hero {
+    margin: 0 20px;
+    height: 110px;
+    border-radius: 15px;
+
+    h2 {
+      font-size: 20px;
+      text-align: left;
+      padding: 0 20px;
+    }
+  }
+
+  /* CARDS CONTAINER */
+  .cards {
+    margin: 20px;
+    padding: 0;
+    background: transparent;
+    gap: 20px;
+
+    grid-template-columns: 1fr; /* 1 colonne */
+  }
+
+  /* CARD */
+  .card {
+    aspect-ratio: auto;
+    height: 255px; /* comme Kasa mobile */
+    border-radius: 10px;
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 40px 20px;
+
+    .footer-logo {
+      height: 30px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+  }
+}
+
+/* ================= About Page ================= */
+.about {
+  margin: 50px 100px;
+
+  .accordion {
+    background-color: #ff6060;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    cursor: pointer;
+
+    .accordion-header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .accordion-body {
+      padding: 0 20px 20px 20px;
+      display: none;
+
+      p {
+        margin: 0;
+        font-weight: 400;
+        font-size: 16px;
+      }
+    }
+
+    &.active .accordion-body {
+      display: block;
+    }
+  }
+}
+
+/* ABOUT PAGE */
+
+.about {
+  margin: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.dropdown {
+  background: #ff6060;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+/* MOBILE */
+@media (max-width: 768px) {
+  .about {
+    margin: 20px;
+
+    .accordion {
+      .accordion-header {
+        font-size: 16px;
+        padding: 15px;
+      }
+
+      .accordion-body p {
+        font-size: 14px;
+      }
+    }
+  }
+
+
+  .about {
+    margin: 20px;
+    gap: 20px;
+  }
+
+  .dropdown {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
