@@ -6,7 +6,6 @@ import Footer from "../components/Footer"
 export default function Home() {
   return (
     <>
-      <Navbar />
       <Hero />
 
       <section className="cards">
@@ -15,7 +14,6 @@ export default function Home() {
         ))}
       </section>
 
-      <Footer />
     </>
   )
 }

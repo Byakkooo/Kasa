@@ -60,7 +60,7 @@ body {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,0.4);/**/
+    background: rgba(0,0,0,0.6);/**/
     z-index: 1; /* overlay */
   }
 
@@ -116,6 +116,60 @@ body {
     z-index: 2;
   }
 }
+
+.collapse {
+  width: 100%;
+}
+
+/* HEADER */
+.collapse-header {
+  background: #ff6060;
+  color: white;
+  padding: 18px 25px;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+/* FLÈCHE */
+.arrow {
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.collapse-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #f6f6f6;
+  transition: max-height 0.4s ease;
+}
+
+/* TEXTE */
+.collapse-content p {
+  margin: 0;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* OUVERT */
+.collapse-content.open {
+  max-height: 500px; /* IMPORTANT */
+}
+
+
 /* FOOTER */
 .footer {
   margin-top: 50px;
