@@ -22,7 +22,7 @@ export default function Collapse({ title, content }) {
 
       {/* CONTENT */}
       <div className={isOpen ? "collapse-content open" : "collapse-content"}>
-        <p>{content}</p>
+        {content}
       </div>
     </div>
   )
