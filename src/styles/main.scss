@@ -556,15 +556,18 @@ body {
   
 
   .logement__header {
-    flex-direction: column;
-    margin: 10px;
-  }
+  display: flex; /* 👈 important */
+  flex-direction: column;
+  margin: 10px;
+}
 
-  .right {
-    flex-direction: row-reverse;
-    justify-content: space-between;
-    align-items: center;
-  }
+.right {
+  display: flex; /* 👈 manquant */
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%; /* 🔥 TRÈS IMPORTANT */
+}
 
   .logement__collapse {
     flex-direction: column;
