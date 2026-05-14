@@ -16,8 +16,8 @@ export default function Home() {
   }, [])
 
   const logementsAffiches = isMobile
-    ? logements.slice(0, 3) // 📱 mobile
-    : logements.slice(0, 6) // 💻 desktop
+    ? logements.slice(0, 3) //  mobile
+    : logements.slice(0, 6) //  desktop
 
   return (
     <>

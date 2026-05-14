@@ -9,8 +9,13 @@ export default function Logement() {
   const { id } = useParams()
 
   const logement = logements.find((item) => item.id === id)
+  console.log(logement, "logement");
 
   const [currentIndex, setCurrentIndex] = useState(0)
+
+  if (!logement) {
+    return <Error/>
+  }
 
 const pictures = logement.pictures
 
@@ -27,9 +32,7 @@ const prevSlide = () => {
 }
 
 
-  if (!logement) {
-    return <Error/>
-  }
+  
 
   return (
     <main className="logement">
@@ -54,11 +57,6 @@ const prevSlide = () => {
     </button>
   )}
 
-  {pictures.length > 1 && (
-    <div className="counter">
-      {currentIndex + 1}/{pictures.length}
-    </div>
-  )}
 
 </div>
 
