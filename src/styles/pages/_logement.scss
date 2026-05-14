@@ -1,0 +1,144 @@
+.logement__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 20px 100px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+
+  h1 {
+    margin: 0;
+    color: #ff6060;
+    font-size: 35px;
+    padding-bottom: 10px;
+  }
+
+  p {
+    margin: 5px 0;
+  }
+}
+
+.location {
+  margin: 0;
+  font-size: 14px;
+  color: black;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+
+  span {
+    background: #ff6060;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-size: 12px;
+  }
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.host {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  p {
+    color: #ff6060;
+    text-align: right;
+    font-weight: 500;
+  }
+
+  img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+  }
+}
+
+.rating {
+  margin-top: 10px;
+
+  span {
+    color: rgb(162, 159, 159);
+    font-size: 35px;
+  }
+
+  .active {
+    color: #ff6060;
+  }
+}
+
+.logement__collapse {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 30px 100px;
+}
+
+@media (max-width: 768px) {
+  .logement__header {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+  }
+
+  .left {
+    h1 {
+      font-size: 18px;
+      padding-bottom: 5px;
+    }
+  }
+
+  .right {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .host {
+    img {
+      width: 32px;
+      height: 32px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+  }
+
+  .rating {
+    margin-top: 0;
+
+    span {
+      font-size: 18px;
+    }
+  }
+
+  .tags {
+    flex-wrap: wrap;
+
+    span {
+      font-size: 10px;
+    }
+  }
+
+  .logement__collapse {
+    flex-direction: column;
+    margin: 10px;
+    gap: 20px;
+  }
+}

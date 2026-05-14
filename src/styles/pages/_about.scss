@@ -1,0 +1,13 @@
+.about {
+  margin: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .about {
+    margin: 20px;
+    gap: 20px;
+  }
+}
