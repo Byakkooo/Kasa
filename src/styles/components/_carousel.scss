@@ -32,7 +32,17 @@
 }
 
 .counter {
-  display: none;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+
+  z-index: 2;
 }
 
 @media (max-width: 768px) {
@@ -48,4 +58,10 @@
   .carousel-arrow {
     font-size: 28px;
   }
+
+  
+  .counter {
+    font-size: 14px;
+    bottom: 10px;
+}
 }

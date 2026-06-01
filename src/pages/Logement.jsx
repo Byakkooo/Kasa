@@ -57,6 +57,12 @@ const prevSlide = () => {
     </button>
   )}
 
+{pictures.length > 1 && (
+  <div className="counter">
+    {currentIndex + 1} / {pictures.length}
+  </div>
+)}
+
 
 </div>
 
